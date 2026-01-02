@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>airbnb</title>
+</head>
+
+<body>
+    <div class="row">
+        <div class="col-8 offset-2"></div>
+    <h3>CREATE A NEW LISTING</h3>
+    <form method="POST" action="/listing">
+        <div class="mb-3">
+            <label for="title" class="form-label">title</label>
+            <input name="listing[title]" placeholder="enter title" type="text" class="form-control">
+        </div><br><br>
+
+
+        <div class="mb-3">
+            <label for="textarea" class="form-label">textarea</label>
+            <textarea name="listing[description]" placeholder="enter description" class="form-control"></textarea>
+        </div><br><br>
+
+
+        <div class="mb-3">
+            <label for="image" class="form-label">image</label>
+            <input name="listing[image]" placeholder="enter image url/link" type="text" class="form-control ">
+        </div><br><br>
+
+        <div class="mb-3">
+            <label for="price" class="form-label">price</label>
+            <input name="listing[price]" placeholder="enter price" type="number" class="form-control">
+        </div><br><br>
+
+        <div class="mb-3">
+            <label for="loaction" class="form-label">location</label>
+            <input name="listing[location]" placeholder="enter loaction" type="text" class="form-control">
+        </div><br><br>
+
+
+        <div class="mb-3">
+            <label for="country" class="form-label">country</label>
+            <input name="listing[country]" placeholder="enter country name" type="text" class="form-control">
+        </div>
+
+        <br><br>
+        <div class="mb-3">
+            <button class="btn btn-dark add-btn">add</button>
+        </div>
+    </form>
+    </div>
+</body>
+
+</html>
